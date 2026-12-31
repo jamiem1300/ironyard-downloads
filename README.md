@@ -2,4 +2,4 @@
 
 This page feeds the game Ironyard its updates. The game fetches them by itself when it starts; there is nothing here to download by hand.
 
-Newest: 0.9.53. The troll carries a tree and throws it. Then he fights with his fists until he rips out another tree, or picks up one of the dead.
+Newest: 0.9.54. Lark's accordion player now runs for his life, begs, and stops your first blow with the squeezebox. He can be killed, and their words stay up long enough to read.
