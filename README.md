@@ -2,4 +2,4 @@
 
 This page feeds the game Ironyard its updates. The game fetches them by itself when it starts; there is nothing here to download by hand.
 
-Newest: 0.9.69. Wild animals live in the journey's zones: hunt them, take the meat and roast it at a campfire. Every zone has a look of its own, with roads that run on, fields, a sawmill and caves. A new fight screen in pencil with a hotkey bar and a compass. Longclaw charges, howls and leaves you his collar. Softer metal sounds, and an Easy setting for kids without blood. Friends need the same version.
+Newest: 0.9.70. All menus are now one travel book drawn on paper, with bookmarks, turning pages, a page of quests, a map and things people ask you to carry. You walk into caves and out again without a key. Arrows hurt without making anybody stagger, and stick in what they hit instead of stopping in the air. Distant trees no longer turn into dots. Nothing holds you any more when a cart throws you off. Friends need the same version.
