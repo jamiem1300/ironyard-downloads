@@ -2,4 +2,4 @@
 
 This page feeds the game Ironyard its updates. The game fetches them by itself when it starts; there is nothing here to download by hand.
 
-Newest: 0.9.73. Gallow Wood is a frightening new place with its own story and a graveyard to fight in. The goblins have a real town now: come as a guest or fight your way in. Every boss on the cart journey shows why it fights you. Daylight changes gradually, sounds fade with distance, and talents can be given back whenever nobody fights you. A second weapon you threw away is back in its place in the next zone, and only the dragon tooth daggers leave somebody smouldering.
+Newest: 0.9.74. The Low Fields are a river village now: a town on stilts over drowned farms, fishing from the jetties, and something in the water. Gallow Wood has a new story, somebody in the fog, and a harder Bone Lord. The first page of the menu shows Story and Arena. A stop or the whole journey can be started again. In the goblin town two invisible walls are gone, you race on the boar you bet on, and Mudge sells what makes it faster.
